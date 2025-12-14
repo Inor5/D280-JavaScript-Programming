@@ -1,0 +1,93 @@
+.nav {
+	padding: 1rem; background:#eee;
+    display: center;
+    }
+
+a {
+  color: black;
+  background-color: pink;
+  border: 1px solid black;
+  padding: 3px;
+  font-weight: bold;
+}
+
+a.active {
+    background-color: hotpink;
+  }
+
+h1 {
+  text-align: center;
+  background-color: pink;
+}
+
+.layout {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100vh;
+}
+
+.left {
+  padding: 1px;
+  display: flex;
+  flex-direction: column;
+}
+
+.map-container {
+  flex: 1 1 auto;
+}
+
+.map-container svg {
+  width: 100%;
+  height: 100%;
+}
+
+
+.map-container svg path.hovered {
+  fill: pink;
+  stroke: #000;
+  stroke-width: 1px;
+  cursor: pointer;
+  transition: fill 120ms ease;
+}
+
+
+.right {
+  /* make left and right equal width */
+  flex: 1;
+  padding: 1px;
+  border-left: 2px solid #ddd;
+  background: #fafafa;
+}
+
+.left {
+  flex: 1;
+}
+
+.info-card {
+  padding: 1rem;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+svg {
+  display: block;
+  margin: auto;
+}
